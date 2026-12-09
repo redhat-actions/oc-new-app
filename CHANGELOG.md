@@ -1,5 +1,29 @@
 # oc-new-app Changelog
 
+## v2.0.1
+
+### Bug Fixes
+- Fix broken OpenShift documentation links. [#67](https://github.com/redhat-actions/oc-new-app/pull/67)
+
+### CI & Infrastructure
+- Add workflow to rebuild bundle on Dependabot PRs. [#52](https://github.com/redhat-actions/oc-new-app/pull/52)
+- Add workflow to auto-approve and auto-merge Dependabot PRs. [#66](https://github.com/redhat-actions/oc-new-app/pull/66)
+- Change Dependabot schedule from weekly to monthly.
+- Switch link checker from `tcort/markdown-link-check` to `lychee`. [#53](https://github.com/redhat-actions/oc-new-app/pull/53)
+- Update CODEOWNERS to use `@redhat-actions/maintainers`; remove repo-level `SECURITY.md` in favor of org default.
+
+### Dependency Updates
+- Bump `cross-spawn` from 7.0.6 to 7.1.2. [#76](https://github.com/redhat-actions/oc-new-app/pull/76)
+- Bump `minimatch` from 11.0.5 to 11.0.10. [#75](https://github.com/redhat-actions/oc-new-app/pull/75)
+- Bump `undici` from 6.27.0 to 6.29.1. [#61](https://github.com/redhat-actions/oc-new-app/pull/61), [#68](https://github.com/redhat-actions/oc-new-app/pull/68)
+- Bump `js-yaml` from 3.14.1 to 3.15.2. [#54](https://github.com/redhat-actions/oc-new-app/pull/54)
+- Bump `brace-expansion` from 5.0.8 to 5.0.12. [#65](https://github.com/redhat-actions/oc-new-app/pull/65)
+- Bump `@vercel/ncc` from 0.44.1 to 0.45.0. [#50](https://github.com/redhat-actions/oc-new-app/pull/50)
+- Bump `@redhat-actions/action-io-generator` from 1.5.0 to 1.6.0. [#56](https://github.com/redhat-actions/oc-new-app/pull/56)
+- Bump `eslint` from 10.8.0 to 10.16.0. [#55](https://github.com/redhat-actions/oc-new-app/pull/55), [#63](https://github.com/redhat-actions/oc-new-app/pull/63), [#71](https://github.com/redhat-actions/oc-new-app/pull/71), [#73](https://github.com/redhat-actions/oc-new-app/pull/73)
+- Bump `typescript-eslint` from 8.65.0 to 8.74.0. [#57](https://github.com/redhat-actions/oc-new-app/pull/57), [#60](https://github.com/redhat-actions/oc-new-app/pull/60), [#64](https://github.com/redhat-actions/oc-new-app/pull/64), [#69](https://github.com/redhat-actions/oc-new-app/pull/69), [#74](https://github.com/redhat-actions/oc-new-app/pull/74)
+- Bump `@types/node` from 26.1.1 to 26.6.11. [#58](https://github.com/redhat-actions/oc-new-app/pull/58), [#59](https://github.com/redhat-actions/oc-new-app/pull/59), [#62](https://github.com/redhat-actions/oc-new-app/pull/62), [#70](https://github.com/redhat-actions/oc-new-app/pull/70), [#72](https://github.com/redhat-actions/oc-new-app/pull/72)
+
 ## v2.0
 ### Breaking Changes
 - Update action runtime from Node20 to Node24.
